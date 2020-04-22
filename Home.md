@@ -107,7 +107,7 @@ struct TDescriptor
 	};
 }
 ```
-The constructor should be included/associated to the object or obtained somehow, in this c++ frame work a constant descriptor function is included. Note type flag standards still need be introduced.
+The constructor should be included/associated to the object or obtained somehow, in this c++ framework a constant descriptor function is included. Note type flag standards still need be introduced.
 ```c++
 template<FSize SizeData, typename TypeValue>
 struct TExample
