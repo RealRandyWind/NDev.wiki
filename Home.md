@@ -68,7 +68,7 @@ This without influencing the object objects need be cast able into each other, c
 ```c++
 /* declare objects */
 TExample<2, FReal> StaticExample();
-TExample<FReal> DynamicTypedExample(), DynamicTypedEmpty();
+TExample<FReal> DynamicTypedExample(2), DynamicTypedEmpty();
 FExample DynamicPureExample(2, sizeof(FReal)), DynamicEmpty();
 
 /* initialize them with value */
