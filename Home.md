@@ -22,7 +22,7 @@ struct TAtomic
 }
 ```
 Atomic objects are used in collection like structures e.g. lists or tables where its important that memory is data specific only an has no alternate information stored since these are again only important to the context of the language and machine.
-* A dynamic version of each atomic element.
+* A dynamic implementation of each static/stack object.
 
 The way this is implemented still needs more thinking towards the use of it, the static or template example. In a way Descriptor already holds a raw version.
 ```c++
