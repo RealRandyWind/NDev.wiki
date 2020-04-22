@@ -75,6 +75,7 @@ FExample DynamicPureExample(2, sizeof(FReal)), DynamicEmpty();
 /* initialize them with value */
 StaticExample = 0.0;
 DynamicExample = 0.0;
+DynamicTypedExample = 0.0;
 DynamicPureExample = 0.0;
 
 /* holds False */
