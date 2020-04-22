@@ -1,6 +1,7 @@
 ## Framework Under Construction
 ### Current Aims
 * Create a separation from atomic objects and static objects.
+
 Atomic objects should not have additional attributes other than the data; nor inherent and such of equal problem to prevent possibly language depended hidden attributes as references or house holding for maintenance purposes that effect minimal structure size of such an object.
 
 Also to dependency of its form constructors are not defined and kept default.
@@ -22,6 +23,7 @@ struct TAtomic
 ```
 Atomic objects are used in collection like structures e.g. lists or tables where its important that memory is data specific only an has no alternate information stored since these are again only important to the context of the language and machine.
 * A dynamic version of each atomic element.
+
 The way this is implemented still needs more thinking towards the use of it, the static or template example. In a way Descriptor already holds a raw version.
 ```c++
 template<FSize SizeData, typename TypeValue>
@@ -61,6 +63,7 @@ struct FExample
 }
 ```
 * Find a way to associate these two elements with each other if possible.
+
 This without influencing the object objects need be cast able into each other, can be done overloading the cast operators, assignment operators, and equality operators. Allowing
 ```c++
 /* declare objects */
@@ -88,6 +91,7 @@ DynamicEmpty == StaticExample
 /* ... */
 ```
 * Each object data related should be deducible to a descriptor (a non template atomic object) form only.
+
 Descriptor object contains minimum data to exchange data in-depended of the structure implementation. 
 ```c++
 struct TDescriptor
