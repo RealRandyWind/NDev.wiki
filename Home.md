@@ -1,6 +1,6 @@
 ## Framework Under Construction
 ### Current Aims
-* Create a separation from atomic objects and static objects.
+* Create a separation from atomic objects and composite objects.
 
 Atomic objects should not have additional attributes other than the data; nor inherent and such of equal problem to prevent possibly language depended hidden attributes as references or house holding for maintenance purposes that effect minimal structure size of such an object.
 
