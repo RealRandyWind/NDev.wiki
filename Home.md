@@ -96,7 +96,7 @@ DynamicEmpty == StaticExample
 
 `FDescriptor` object contains minimum data to exchange data in-depended of the structure implementation. 
 ```c++
-struct TDescriptor
+struct FDescriptor
 {
 	FSize Type, SizeOf, Size, _Size, Stride, Offset, N;
 	FBoolean bHeap;
